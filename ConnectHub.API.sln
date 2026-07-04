@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConnectHub.API", "ConnectHub.API\ConnectHub.API.csproj", "{B622DDE5-9A8D-4864-9999-B3F8E73D92B0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B622DDE5-9A8D-4864-9999-B3F8E73D92B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B622DDE5-9A8D-4864-9999-B3F8E73D92B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B622DDE5-9A8D-4864-9999-B3F8E73D92B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B622DDE5-9A8D-4864-9999-B3F8E73D92B0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {67B376C4-C28D-4ED6-99EA-138FB3D575A6}
+	EndGlobalSection
+EndGlobal
